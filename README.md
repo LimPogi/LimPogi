@@ -4,7 +4,7 @@
 <h3 align="center">Junior Frontend Developer | Aspiring Full Stack Developer</h3>
 
 <p align="center">
-  <a href="https://jrlimjoco-portfolio.vercel.app/">Portfolio</a> •
+  <a href="https://jrlimjoco-portfolio.vercel.app/">🌐 Portfolio</a> •
   <a href="https://github.com/LimPogi">GitHub</a> •
   <a href="https://www.linkedin.com/in/john-ronan-limjoco-a0085b400/">LinkedIn</a>
 </p>
@@ -61,39 +61,43 @@ I enjoy turning ideas into functional, responsive, and user-friendly websites an
 ## 🚀 Featured Projects
 
 ### 1. TaskFlow – Task Management Application
+
 A task management application featuring user authentication, task organization, Kanban boards, priorities, and progress tracking.
 
 - **Tech:** React, Vite, Supabase, PostgreSQL
-- [Live Demo](https://task-flow-silk-rho.vercel.app/)
-- [GitHub Repository](https://github.com/LimPogi/TaskFlow)
+- 🔗 [Live Demo](https://task-flow-silk-rho.vercel.app/)
+- 💻 [GitHub Repository](https://github.com/LimPogi/TaskFlow)
 
 ### 2. StockWise – Inventory Management System
+
 A full-stack inventory management application with product management, stock monitoring, dashboard statistics, and low-stock alerts.
 
 - **Tech:** HTML, CSS, JavaScript, Node.js, Express, Supabase
-- [Live Demo](https://stockwiseee-dgjfrakkq-limpogis-projects.vercel.app/#dashboard)
-- [GitHub Repository](https://github.com/LimPogi/StockWise)
+- 🔗 [Live Demo](https://stockwiseee-dgjfrakkq-limpogis-projects.vercel.app/#dashboard)
+- 💻 [GitHub Repository](https://github.com/LimPogi/StockWise)
 
 ### 3. Nova Digital Solutions – Business Landing Page
+
 A responsive business landing page showcasing services, projects, and contact information.
 
 - **Tech:** HTML, CSS, JavaScript, Bootstrap 5
-- [Live Demo](https://nds687.vercel.app/)
-- [GitHub Repository](https://github.com/LimPogi/NovaDigitalSolutions)
+- 🔗 [Live Demo](https://nds687.vercel.app/)
+- 💻 [GitHub Repository](https://github.com/LimPogi/NovaDigitalSolutions)
 
 ### 4. OakTheme – Shopify E-commerce Store
+
 A customized Shopify storefront concept for a specialty coffee brand, featuring a warm visual identity and e-commerce layout.
 
 - **Platform:** Shopify
-- [Visit Store](https://oaktheme-eidy9vb0.myshopify.com/)
+- 🛍️ [Visit Store](https://oaktheme-eidy9vb0.myshopify.com/)
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LimPogi&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LimPogi&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=LimPogi&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LimPogi&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used programming languages" />
 </p>
 
 ---
@@ -110,10 +114,10 @@ A customized Shopify storefront concept for a specialty coffee brand, featuring 
 
 ## 📫 Connect With Me
 
-- **Portfolio:** https://jrlimjoco-portfolio.vercel.app/
-- **GitHub:** https://github.com/LimPogi
-- **LinkedIn:** https://www.linkedin.com/in/john-ronan-limjoco-a0085b400/
-- **Email:** cirolimjoco@gmail.com
+- 🌐 **Portfolio:** https://jrlimjoco-portfolio.vercel.app/
+- 💻 **GitHub:** https://github.com/LimPogi
+- 💼 **LinkedIn:** https://www.linkedin.com/in/john-ronan-limjoco-a0085b400/
+- 📧 **Email:** cirolimjoco@gmail.com
 
 ---
 

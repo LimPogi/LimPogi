@@ -1,94 +1,122 @@
 
-# Hi, I'm John Ronan Limjoco! 👋
+<h1 align="center">Hi, I'm John Ronan Limjoco 👋</h1>
 
-### Junior Frontend Developer | Aspiring Full Stack Developer
+<h3 align="center">Junior Frontend Developer | Aspiring Full Stack Developer</h3>
 
-I'm an Information Systems graduate from Pampanga, Philippines, interested in building responsive, user-friendly, and functional web applications.
+<p align="center">
+  <a href="https://jrlimjoco-portfolio.vercel.app/">Portfolio</a> •
+  <a href="https://github.com/LimPogi">GitHub</a> •
+  <a href="https://www.linkedin.com/in/john-ronan-limjoco-a0085b400/">LinkedIn</a>
+</p>
 
-I enjoy turning ideas into practical projects while continuously improving my skills in frontend development, backend integration, and database management.
+---
 
-- 🌱 Currently improving my skills in React, JavaScript, and full-stack development.
-- 💻 Building personal projects to strengthen my development experience.
-- 🎯 Working toward becoming a Full Stack Developer.
-- 📍 Based in Pampanga, Philippines.
+## 👨‍💻 About Me
+
+I'm an Information Systems graduate from the Philippines with an interest in web development and building practical applications.
+
+I enjoy turning ideas into functional, responsive, and user-friendly websites and applications. I continue to improve my skills through hands-on projects and independent learning.
+
+- 🔭 Currently building and improving web development projects.
+- 🌱 Learning more about React, JavaScript, and full-stack development.
+- 💡 Interested in frontend and full-stack development opportunities.
+- 🎯 Goal: Grow as a developer by building useful, real-world applications.
+
+---
 
 ## 🛠️ Technical Skills
 
 **Frontend Development**
-- HTML5
-- CSS3
-- JavaScript (ES6+)
-- React.js
-- Bootstrap 5
-- Tailwind CSS
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 **Backend Development**
-- Node.js
-- Express.js
-- REST API Integration
-- JWT Authentication
-- C# Fundamentals
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![C Sharp](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 
 **Database**
-- PostgreSQL
-- Supabase
-- MySQL
-- SQL Server
 
-**Tools and Platforms**
-- Git and GitHub
-- Visual Studio Code
-- Vercel
-- Render
-- Shopify
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Tools & Platforms**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
+
+---
 
 ## 🚀 Featured Projects
 
 ### 1. TaskFlow – Task Management Application
-A task management application featuring user authentication, task organization, Kanban workflow, priorities, due dates, and progress tracking.
+A task management application featuring user authentication, task organization, Kanban boards, priorities, and progress tracking.
 
-**Technologies:** React, Vite, JavaScript, Supabase, PostgreSQL
-
+- **Tech:** React, Vite, Supabase, PostgreSQL
 - [Live Demo](https://task-flow-silk-rho.vercel.app/)
-- [Source Code](https://github.com/LimPogi/TaskFlow)
+- [GitHub Repository](https://github.com/LimPogi/TaskFlow)
 
 ### 2. StockWise – Inventory Management System
-A full-stack inventory management application for managing products, monitoring stock levels, recording inventory movements, and viewing low-stock alerts.
+A full-stack inventory management application with product management, stock monitoring, dashboard statistics, and low-stock alerts.
 
-**Technologies:** HTML, CSS, JavaScript, Node.js, Express.js, Supabase, PostgreSQL
-
-- [Live Demo](https://stockwiseee-dgjfrakkq-limpogis-projects.vercel.app/)
-- [Source Code](https://github.com/LimPogi/StockWise)
+- **Tech:** HTML, CSS, JavaScript, Node.js, Express, Supabase
+- [Live Demo](https://stockwiseee-dgjfrakkq-limpogis-projects.vercel.app/#dashboard)
+- [GitHub Repository](https://github.com/LimPogi/StockWise)
 
 ### 3. Nova Digital Solutions – Business Landing Page
-A responsive business landing page showcasing company information, digital services, projects, and contact details.
+A responsive business landing page showcasing services, projects, and contact information.
 
-**Technologies:** HTML5, CSS3, JavaScript, Bootstrap 5
-
+- **Tech:** HTML, CSS, JavaScript, Bootstrap 5
 - [Live Demo](https://nds687.vercel.app/)
-- [Source Code](https://github.com/LimPogi/NovaDigitalSolutions)
+- [GitHub Repository](https://github.com/LimPogi/NovaDigitalSolutions)
 
 ### 4. OakTheme – Shopify E-commerce Store
-A specialty coffee e-commerce storefront customized using Shopify, with a focus on product presentation, branding, and user experience.
+A customized Shopify storefront concept for a specialty coffee brand, featuring a warm visual identity and e-commerce layout.
 
-**Platform:** Shopify
-
-- [View Store](https://oaktheme-eidy9vb0.myshopify.com/)
-
-## 📚 Currently Learning
-
-- Improving React development skills
-- Strengthening JavaScript fundamentals
-- Building full-stack applications
-- Learning better software development practices
-
-## 🤝 Connect With Me
-
-- **Portfolio:** [jrlimjoco-portfolio.vercel.app](https://jrlimjoco-portfolio.vercel.app/)
-- **GitHub:** [github.com/LimPogi](https://github.com/LimPogi)
-- **LinkedIn:** [John Ronan Limjoco](https://www.linkedin.com/in/john-ronan-limjoco-a0085b400/)
-- **Email:** [cirolimjoco@gmail.com](mailto:cirolimjoco@gmail.com)
+- **Platform:** Shopify
+- [Visit Store](https://oaktheme-eidy9vb0.myshopify.com/)
 
 ---
 
-⭐ Thanks for visiting my GitHub profile!
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=LimPogi&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LimPogi&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+---
+
+## 📚 Currently Learning
+
+- Improving JavaScript and React development.
+- Building full-stack applications.
+- Working with databases and REST APIs.
+- Improving responsive design and user experience.
+- Learning better software development practices.
+
+---
+
+## 📫 Connect With Me
+
+- **Portfolio:** https://jrlimjoco-portfolio.vercel.app/
+- **GitHub:** https://github.com/LimPogi
+- **LinkedIn:** https://www.linkedin.com/in/john-ronan-limjoco-a0085b400/
+- **Email:** cirolimjoco@gmail.com
+
+---
+
+<p align="center">
+  <i>Thanks for visiting my profile! Let's build something great. 🚀</i>
+</p>
